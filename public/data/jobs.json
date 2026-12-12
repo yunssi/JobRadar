@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-11T10:53:28Z",
+  "generated_at": "2026-12-12T11:00:25Z",
   "baseline_ready": true,
   "stats": {
     "total": 493,
     "active_total": 125,
-    "new_today": 4,
-    "healthy_sources": 26,
+    "new_today": 0,
+    "healthy_sources": 27,
     "degraded_sources": 2,
-    "failed_sources": 2,
+    "failed_sources": 1,
     "source_count": 30
   },
   "sources": [
@@ -20,8 +20,8 @@
       "home": "https://lhes.co.kr/",
       "ok": true,
       "health": "healthy",
-      "last_checked": "2026-12-11T10:53:28Z",
-      "last_success": "2026-12-11T10:53:28Z",
+      "last_checked": "2026-12-12T11:00:25Z",
+      "last_success": "2026-12-12T11:00:25Z",
       "found": 13,
       "error": null
     },
@@ -34,8 +34,8 @@
       "home": "https://www.kepcofms.co.kr/",
       "ok": true,
       "health": "degraded",
-      "last_checked": "2026-12-11T10:53:28Z",
-      "last_success": "2026-12-11T10:53:28Z",
+      "last_checked": "2026-12-12T11:00:25Z",
+      "last_success": "2026-12-12T11:00:25Z",
       "found": 0,
       "error": "Recruitment markers were not found in fetched pages"
     },
@@ -48,8 +48,8 @@
       "home": "https://kamcofmc.co.kr/",
       "ok": true,
       "health": "healthy",
-      "last_checked": "2026-12-11T10:53:28Z",
-      "last_success": "2026-12-11T10:53:28Z",
+      "last_checked": "2026-12-12T11:00:25Z",
+      "last_success": "2026-12-12T11:00:25Z",
       "found": 14,
       "error": null
     },
@@ -62,7 +62,7 @@
       "home": "https://krafm.co.kr/",
       "ok": false,
       "health": "error",
-      "last_checked": "2026-12-11T10:53:28Z",
+      "last_checked": "2026-12-12T11:00:25Z",
       "last_success": "2026-11-20T02:15:55Z",
       "found": 0,
       "error": "https://krafm.applyin.co.kr/built-in/jobs: URLError: <urlopen error timed out>"
@@ -76,8 +76,8 @@
       "home": "http://www.cleanmetro.co.kr/",
       "ok": true,
       "health": "healthy",
-      "last_checked": "2026-12-11T10:53:28Z",
-      "last_success": "2026-12-11T10:53:28Z",
+      "last_checked": "2026-12-12T11:00:25Z",
+      "last_success": "2026-12-12T11:00:25Z",
       "found": 0,
       "error": null
     },
@@ -90,8 +90,8 @@
       "home": "https://www.smrtg.co.kr/",
       "ok": true,
       "health": "healthy",
-      "last_checked": "2026-12-11T10:53:28Z",
-      "last_success": "2026-12-11T10:53:28Z",
+      "last_checked": "2026-12-12T11:00:25Z",
+      "last_success": "2026-12-12T11:00:25Z",
       "found": 29,
       "error": null
     },
@@ -104,8 +104,8 @@
       "home": "https://www.smrte.co.kr/",
       "ok": true,
       "health": "healthy",
-      "last_checked": "2026-12-11T10:53:28Z",
-      "last_success": "2026-12-11T10:53:28Z",
+      "last_checked": "2026-12-12T11:00:25Z",
+      "last_success": "2026-12-12T11:00:25Z",
       "found": 2,
       "error": null
     },
@@ -118,8 +118,8 @@
       "home": "https://www.kacas.kr/",
       "ok": true,
       "health": "healthy",
-      "last_checked": "2026-12-11T10:53:28Z",
-      "last_success": "2026-12-11T10:53:28Z",
+      "last_checked": "2026-12-12T11:00:25Z",
+      "last_success": "2026-12-12T11:00:25Z",
       "found": 6,
       "error": null
     },
@@ -132,8 +132,8 @@
       "home": "https://www.airportos.co.kr/",
       "ok": true,
       "health": "healthy",
-      "last_checked": "2026-12-11T10:53:28Z",
-      "last_success": "2026-12-11T10:53:28Z",
+      "last_checked": "2026-12-12T11:00:25Z",
+      "last_success": "2026-12-12T11:00:25Z",
       "found": 0,
       "error": null
     },
@@ -146,8 +146,8 @@
       "home": "https://www.airportfc.co.kr/",
       "ok": true,
       "health": "healthy",
-      "last_checked": "2026-12-11T10:53:28Z",
-      "last_success": "2026-12-11T10:53:28Z",
+      "last_checked": "2026-12-12T11:00:25Z",
+      "last_success": "2026-12-12T11:00:25Z",
       "found": 0,
       "error": null
     },
@@ -160,8 +160,8 @@
       "home": "https://airportsc.kr/",
       "ok": true,
       "health": "healthy",
-      "last_checked": "2026-12-11T10:53:28Z",
-      "last_success": "2026-12-11T10:53:28Z",
+      "last_checked": "2026-12-12T11:00:25Z",
+      "last_success": "2026-12-12T11:00:25Z",
       "found": 1,
       "error": null
     },
@@ -174,8 +174,8 @@
       "home": "https://airsecure.co.kr/",
       "ok": true,
       "health": "healthy",
-      "last_checked": "2026-12-11T10:53:28Z",
-      "last_success": "2026-12-11T10:53:28Z",
+      "last_checked": "2026-12-12T11:00:25Z",
+      "last_success": "2026-12-12T11:00:25Z",
       "found": 4,
       "error": null
     },
@@ -188,8 +188,8 @@
       "home": "https://www.korailtech.com/",
       "ok": true,
       "health": "healthy",
-      "last_checked": "2026-12-11T10:53:28Z",
-      "last_success": "2026-12-11T10:53:28Z",
+      "last_checked": "2026-12-12T11:00:25Z",
+      "last_success": "2026-12-12T11:00:25Z",
       "found": 7,
       "error": null
     },
@@ -202,8 +202,8 @@
       "home": "https://www.korailnetworks.com/",
       "ok": true,
       "health": "healthy",
-      "last_checked": "2026-12-11T10:53:28Z",
-      "last_success": "2026-12-11T10:53:28Z",
+      "last_checked": "2026-12-12T11:00:25Z",
+      "last_success": "2026-12-12T11:00:25Z",
       "found": 1,
       "error": null
     },
@@ -216,8 +216,8 @@
       "home": "https://www.kdbbiz.co.kr/",
       "ok": true,
       "health": "healthy",
-      "last_checked": "2026-12-11T10:53:28Z",
-      "last_success": "2026-12-11T10:53:28Z",
+      "last_checked": "2026-12-12T11:00:25Z",
+      "last_success": "2026-12-12T11:00:25Z",
       "found": 0,
       "error": null
     },
@@ -230,8 +230,8 @@
       "home": "https://www.ibkservice.co.kr/",
       "ok": true,
       "health": "healthy",
-      "last_checked": "2026-12-11T10:53:28Z",
-      "last_success": "2026-12-11T10:53:28Z",
+      "last_checked": "2026-12-12T11:00:25Z",
+      "last_success": "2026-12-12T11:00:25Z",
       "found": 2,
       "error": null
     },
@@ -244,8 +244,8 @@
       "home": "https://www.kohom.or.kr/",
       "ok": true,
       "health": "healthy",
-      "last_checked": "2026-12-11T10:53:28Z",
-      "last_success": "2026-12-11T10:53:28Z",
+      "last_checked": "2026-12-12T11:00:25Z",
+      "last_success": "2026-12-12T11:00:25Z",
       "found": 2,
       "error": null
     },
@@ -258,8 +258,8 @@
       "home": "https://www.exservice.co.kr/",
       "ok": true,
       "health": "healthy",
-      "last_checked": "2026-12-11T10:53:28Z",
-      "last_success": "2026-12-11T10:53:28Z",
+      "last_checked": "2026-12-12T11:00:25Z",
+      "last_success": "2026-12-12T11:00:25Z",
       "found": 20,
       "error": null
     },
@@ -272,8 +272,8 @@
       "home": "http://www.ktopartners.com/",
       "ok": true,
       "health": "healthy",
-      "last_checked": "2026-12-11T10:53:28Z",
-      "last_success": "2026-12-11T10:53:28Z",
+      "last_checked": "2026-12-12T11:00:25Z",
+      "last_success": "2026-12-12T11:00:25Z",
       "found": 15,
       "error": null
     },
@@ -286,8 +286,8 @@
       "home": "https://www.gklwith.co.kr/",
       "ok": true,
       "health": "healthy",
-      "last_checked": "2026-12-11T10:53:28Z",
-      "last_success": "2026-12-11T10:53:28Z",
+      "last_checked": "2026-12-12T11:00:25Z",
+      "last_success": "2026-12-12T11:00:25Z",
       "found": 1,
       "error": null
     },
@@ -300,8 +300,8 @@
       "home": "https://www.sbfm.co.kr/",
       "ok": true,
       "health": "healthy",
-      "last_checked": "2026-12-11T10:53:28Z",
-      "last_success": "2026-12-11T10:53:28Z",
+      "last_checked": "2026-12-12T11:00:25Z",
+      "last_success": "2026-12-12T11:00:25Z",
       "found": 3,
       "error": null
     },
@@ -314,8 +314,8 @@
       "home": "https://www.kibomate.co.kr/",
       "ok": true,
       "health": "healthy",
-      "last_checked": "2026-12-11T10:53:28Z",
-      "last_success": "2026-12-11T10:53:28Z",
+      "last_checked": "2026-12-12T11:00:25Z",
+      "last_success": "2026-12-12T11:00:25Z",
       "found": 0,
       "error": null
     },
@@ -328,8 +328,8 @@
       "home": "http://lxp.co.kr/",
       "ok": true,
       "health": "healthy",
-      "last_checked": "2026-12-11T10:53:28Z",
-      "last_success": "2026-12-11T10:53:28Z",
+      "last_checked": "2026-12-12T11:00:25Z",
+      "last_success": "2026-12-12T11:00:25Z",
       "found": 0,
       "error": null
     },
@@ -342,8 +342,8 @@
       "home": "http://kicoxp.com/",
       "ok": true,
       "health": "healthy",
-      "last_checked": "2026-12-11T10:53:28Z",
-      "last_success": "2026-12-11T10:53:28Z",
+      "last_checked": "2026-12-12T11:00:25Z",
+      "last_success": "2026-12-12T11:00:25Z",
       "found": 0,
       "error": null
     },
@@ -356,8 +356,8 @@
       "home": "https://www.kwateromc.co.kr/",
       "ok": true,
       "health": "degraded",
-      "last_checked": "2026-12-11T10:53:28Z",
-      "last_success": "2026-12-11T10:53:28Z",
+      "last_checked": "2026-12-12T11:00:25Z",
+      "last_success": "2026-12-12T11:00:25Z",
       "found": 3,
       "error": "https://www.kwateromc.co.kr/www/selectBbsNttView.do?bbsNo=5&integrDeptCode=&key=759&nttNo=1538&searchCnd=all&searchCtgry=&searchKrwd=: recruitment period was not recognized; https://www.kwateromc.co.kr/www/selectBbsNttView.do?bbsNo=5&integrDeptCode=&key=759&nttNo=1530&searchCnd=all&searchCtgry=&searchKrwd=: recruitment period was not recognized"
     },
@@ -370,8 +370,8 @@
       "home": "https://koworks.org/",
       "ok": true,
       "health": "healthy",
-      "last_checked": "2026-12-11T10:53:28Z",
-      "last_success": "2026-12-11T10:53:28Z",
+      "last_checked": "2026-12-12T11:00:25Z",
+      "last_success": "2026-12-12T11:00:25Z",
       "found": 0,
       "error": null
     },
@@ -384,8 +384,8 @@
       "home": "https://kbsbiz.co.kr/",
       "ok": true,
       "health": "healthy",
-      "last_checked": "2026-12-11T10:53:28Z",
-      "last_success": "2026-12-11T10:53:28Z",
+      "last_checked": "2026-12-12T11:00:25Z",
+      "last_success": "2026-12-12T11:00:25Z",
       "found": 0,
       "error": null
     },
@@ -398,8 +398,8 @@
       "home": "https://poma.hrdms.kr/#/recruitment/list",
       "ok": true,
       "health": "healthy",
-      "last_checked": "2026-12-11T10:53:28Z",
-      "last_success": "2026-12-11T10:53:28Z",
+      "last_checked": "2026-12-12T11:00:25Z",
+      "last_success": "2026-12-12T11:00:25Z",
       "found": 0,
       "error": null
     },
@@ -410,12 +410,12 @@
       "organization_type": "local_public_corporation",
       "job_fit": "core",
       "home": "https://www.swr.or.kr/",
-      "ok": false,
-      "health": "error",
-      "last_checked": "2026-12-11T10:53:28Z",
-      "last_success": "2026-12-10T09:29:37Z",
+      "ok": true,
+      "health": "healthy",
+      "last_checked": "2026-12-12T11:00:25Z",
+      "last_success": "2026-12-12T11:00:25Z",
       "found": 1,
-      "error": "https://www.swr.or.kr/cpage/board/job.do?menu_cd=C0003&srch_input1=00002: TimeoutError: The read operation timed out"
+      "error": null
     },
     {
       "id": "incheon-facilities",
@@ -426,8 +426,8 @@
       "home": "https://www.insiseol.or.kr/",
       "ok": true,
       "health": "healthy",
-      "last_checked": "2026-12-11T10:53:28Z",
-      "last_success": "2026-12-11T10:53:28Z",
+      "last_checked": "2026-12-12T11:00:25Z",
+      "last_success": "2026-12-12T11:00:25Z",
       "found": 1,
       "error": null
     }
@@ -445,7 +445,7 @@
         "전환친화"
       ],
       "first_seen": "2026-12-11T10:53:28Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -462,7 +462,7 @@
         "전환친화"
       ],
       "first_seen": "2026-12-11T10:53:28Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -480,7 +480,7 @@
         "전환친화"
       ],
       "first_seen": "2026-12-11T10:53:28Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -494,7 +494,7 @@
       "score": 0,
       "tags": [],
       "first_seen": "2026-12-11T10:53:28Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -524,7 +524,7 @@
       "score": 0,
       "tags": [],
       "first_seen": "2026-12-10T09:29:37Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -538,7 +538,7 @@
       "score": 0,
       "tags": [],
       "first_seen": "2026-12-09T05:39:33Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -552,7 +552,7 @@
       "score": 0,
       "tags": [],
       "first_seen": "2026-12-08T07:05:06Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -568,7 +568,7 @@
         "전환친화"
       ],
       "first_seen": "2026-12-08T07:05:06Z",
-      "last_seen": "2026-12-10T09:29:37Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -601,7 +601,7 @@
         "관심직무"
       ],
       "first_seen": "2026-12-04T10:37:54Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -617,7 +617,7 @@
         "전환친화"
       ],
       "first_seen": "2026-12-03T20:58:44Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -633,7 +633,7 @@
         "전환친화"
       ],
       "first_seen": "2026-12-03T20:58:44Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -649,7 +649,7 @@
         "전환친화"
       ],
       "first_seen": "2026-12-03T20:58:44Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -666,7 +666,7 @@
         "전환친화"
       ],
       "first_seen": "2026-12-03T20:58:44Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -683,7 +683,7 @@
         "전환친화"
       ],
       "first_seen": "2026-12-03T20:58:44Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -699,7 +699,7 @@
         "전환친화"
       ],
       "first_seen": "2026-12-02T16:45:02Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -715,7 +715,7 @@
         "전환친화"
       ],
       "first_seen": "2026-12-02T16:45:02Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -731,7 +731,7 @@
         "전환친화"
       ],
       "first_seen": "2026-12-02T16:45:02Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -747,7 +747,7 @@
         "전환친화"
       ],
       "first_seen": "2026-12-02T16:45:02Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -763,7 +763,7 @@
         "전환친화"
       ],
       "first_seen": "2026-12-01T09:53:53Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -797,7 +797,7 @@
         "관심직무"
       ],
       "first_seen": "2026-12-01T09:53:53Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -846,7 +846,7 @@
         "관심직무"
       ],
       "first_seen": "2026-11-30T02:40:40Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -974,7 +974,7 @@
         "전환친화"
       ],
       "first_seen": "2026-11-25T04:08:08Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -1057,7 +1057,7 @@
         "전환친화"
       ],
       "first_seen": "2026-11-24T05:17:26Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -1140,7 +1140,7 @@
         "전환친화"
       ],
       "first_seen": "2026-11-23T01:37:18Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -1340,7 +1340,7 @@
         "전환친화"
       ],
       "first_seen": "2026-11-17T03:46:27Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -1356,7 +1356,7 @@
         "전환친화"
       ],
       "first_seen": "2026-11-17T03:46:27Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -1386,7 +1386,7 @@
       "score": 0,
       "tags": [],
       "first_seen": "2026-11-15T00:59:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -1416,7 +1416,7 @@
         "전환친화"
       ],
       "first_seen": "2026-11-13T01:47:41Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -1430,7 +1430,7 @@
       "score": 0,
       "tags": [],
       "first_seen": "2026-11-13T01:47:41Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -1446,7 +1446,7 @@
         "관심직무"
       ],
       "first_seen": "2026-11-13T01:47:41Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -1463,7 +1463,7 @@
         "관심직무"
       ],
       "first_seen": "2026-11-13T01:47:41Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -1477,7 +1477,7 @@
       "score": 0,
       "tags": [],
       "first_seen": "2026-11-13T01:47:41Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -1493,7 +1493,7 @@
         "관심직무"
       ],
       "first_seen": "2026-11-13T01:47:41Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -1510,7 +1510,7 @@
         "관심직무"
       ],
       "first_seen": "2026-11-13T01:47:41Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -1524,7 +1524,7 @@
       "score": 0,
       "tags": [],
       "first_seen": "2026-11-13T01:47:41Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -1540,7 +1540,7 @@
         "관심직무"
       ],
       "first_seen": "2026-11-13T01:47:41Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -1606,7 +1606,7 @@
         "전환친화"
       ],
       "first_seen": "2026-11-12T02:14:00Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -1636,7 +1636,7 @@
       "score": 0,
       "tags": [],
       "first_seen": "2026-11-11T01:12:50Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -1650,7 +1650,7 @@
       "score": 0,
       "tags": [],
       "first_seen": "2026-11-11T01:12:50Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -1774,7 +1774,7 @@
         "전환친화"
       ],
       "first_seen": "2026-11-06T01:30:13Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -1823,7 +1823,7 @@
         "전환친화"
       ],
       "first_seen": "2026-11-06T01:30:13Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -1839,7 +1839,7 @@
         "전환친화"
       ],
       "first_seen": "2026-11-06T01:30:13Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -1855,7 +1855,7 @@
         "전환친화"
       ],
       "first_seen": "2026-11-06T01:30:13Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -1871,7 +1871,7 @@
         "전환친화"
       ],
       "first_seen": "2026-11-06T01:30:13Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -1887,7 +1887,7 @@
         "전환친화"
       ],
       "first_seen": "2026-11-06T01:30:13Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -1903,7 +1903,7 @@
         "전환친화"
       ],
       "first_seen": "2026-11-06T01:30:13Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -1919,7 +1919,7 @@
         "전환친화"
       ],
       "first_seen": "2026-11-06T01:30:13Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -1935,7 +1935,7 @@
         "전환친화"
       ],
       "first_seen": "2026-11-06T01:30:13Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -1951,7 +1951,7 @@
         "전환친화"
       ],
       "first_seen": "2026-11-06T01:30:13Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -1967,7 +1967,7 @@
         "전환친화"
       ],
       "first_seen": "2026-11-06T01:30:13Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -1984,7 +1984,7 @@
         "전환친화"
       ],
       "first_seen": "2026-11-06T01:30:13Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -2001,7 +2001,7 @@
         "전환친화"
       ],
       "first_seen": "2026-11-06T01:30:13Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -2231,7 +2231,7 @@
         "전환친화"
       ],
       "first_seen": "2026-10-31T00:43:18Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -2456,7 +2456,7 @@
         "전환친화"
       ],
       "first_seen": "2026-10-23T23:50:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -2473,7 +2473,7 @@
         "전환친화"
       ],
       "first_seen": "2026-10-23T23:50:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -2587,7 +2587,7 @@
         "전환친화"
       ],
       "first_seen": "2026-10-20T00:17:33Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -2604,7 +2604,7 @@
         "전환친화"
       ],
       "first_seen": "2026-10-20T00:17:33Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -2681,7 +2681,7 @@
         "전환친화"
       ],
       "first_seen": "2026-10-15T23:39:49Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -2773,7 +2773,7 @@
         "전환친화"
       ],
       "first_seen": "2026-10-13T02:33:18Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -2906,7 +2906,7 @@
         "전환친화"
       ],
       "first_seen": "2026-10-08T00:57:09Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -2922,7 +2922,7 @@
         "전환친화"
       ],
       "first_seen": "2026-10-07T00:38:53Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -2938,7 +2938,7 @@
         "전환친화"
       ],
       "first_seen": "2026-10-07T00:38:53Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -2954,7 +2954,7 @@
         "전환친화"
       ],
       "first_seen": "2026-10-06T01:44:37Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -3195,7 +3195,7 @@
         "전환친화"
       ],
       "first_seen": "2026-09-23T23:39:03Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -3229,7 +3229,7 @@
         "전환친화"
       ],
       "first_seen": "2026-09-22T23:35:28Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -3331,7 +3331,7 @@
       "score": 0,
       "tags": [],
       "first_seen": "2026-09-17T23:32:18Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -3347,7 +3347,7 @@
         "전환친화"
       ],
       "first_seen": "2026-09-17T23:32:18Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -3592,7 +3592,7 @@
         "전환친화"
       ],
       "first_seen": "2026-09-09T23:12:18Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -4513,7 +4513,7 @@
         "전환친화"
       ],
       "first_seen": "2026-08-05T22:18:46Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -4529,7 +4529,7 @@
         "전환친화"
       ],
       "first_seen": "2026-08-05T22:18:46Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -4543,7 +4543,7 @@
       "score": 0,
       "tags": [],
       "first_seen": "2026-08-05T22:18:46Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -4639,7 +4639,7 @@
         "전환친화"
       ],
       "first_seen": "2026-08-03T22:16:18Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -4739,7 +4739,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-31T22:14:33Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -4865,7 +4865,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-27T22:16:19Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -4881,7 +4881,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-27T22:16:19Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -5149,7 +5149,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-23T22:12:47Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -5231,7 +5231,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-22T22:14:59Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": false,
       "active": true
     },
@@ -5659,7 +5659,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T13:24:22Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -5673,7 +5673,7 @@
       "score": 0,
       "tags": [],
       "first_seen": "2026-07-20T13:24:22Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -5687,7 +5687,7 @@
       "score": 0,
       "tags": [],
       "first_seen": "2026-07-20T13:24:22Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -5703,7 +5703,7 @@
         "관심직무"
       ],
       "first_seen": "2026-07-20T13:24:22Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -5811,7 +5811,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -5827,7 +5827,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -5844,7 +5844,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -5861,7 +5861,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -5877,7 +5877,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6164,7 +6164,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6402,7 +6402,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6418,7 +6418,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6434,7 +6434,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6450,7 +6450,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6466,7 +6466,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6482,7 +6482,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6498,7 +6498,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6512,7 +6512,7 @@
       "score": 0,
       "tags": [],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6528,7 +6528,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6542,7 +6542,7 @@
       "score": 0,
       "tags": [],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6558,7 +6558,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6574,7 +6574,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6590,7 +6590,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6606,7 +6606,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6622,7 +6622,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6638,7 +6638,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6652,7 +6652,7 @@
       "score": 0,
       "tags": [],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6668,7 +6668,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6684,7 +6684,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6698,7 +6698,7 @@
       "score": 0,
       "tags": [],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6714,7 +6714,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6730,7 +6730,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6744,7 +6744,7 @@
       "score": 0,
       "tags": [],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6760,7 +6760,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6776,7 +6776,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6792,7 +6792,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6874,7 +6874,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6923,7 +6923,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6940,7 +6940,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6956,7 +6956,7 @@
         "관심직무"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6972,7 +6972,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -6986,7 +6986,7 @@
       "score": 0,
       "tags": [],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -7460,7 +7460,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -7476,7 +7476,7 @@
         "관심직무"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -7492,7 +7492,7 @@
         "관심직무"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -7508,7 +7508,7 @@
         "관심직무"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -7572,7 +7572,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
@@ -7979,7 +7979,7 @@
         "전환친화"
       ],
       "first_seen": "2026-07-20T01:35:34Z",
-      "last_seen": "2026-12-11T10:53:28Z",
+      "last_seen": "2026-12-12T11:00:25Z",
       "baseline": true,
       "active": true
     },
